@@ -1,4 +1,3 @@
-Welcome to the helloworld wiki!
 ## 本周计划
 - 可靠性数学
 - 算法课
@@ -7,3 +6,5 @@ Welcome to the helloworld wiki!
 - 动力学节拍器作业
 - 嵌入式实验
 - 测试性建模仿真
+hello world
+***
